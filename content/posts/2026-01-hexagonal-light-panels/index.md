@@ -9,6 +9,8 @@ cover:
     image: cover.jpg
 ---
 
+**Update 18/10/2026:** I added a new additional tile with IKEA Skadis compatible holes.
+
 ## Introduction
 
 A while ago a built some [moodlite light panels](https://www.printables.com/model/1417-moodlite-rgb-wall-mountable-lights), an open source model similar to Nanoleaf triangles. In fact I remixed the original model to made some improvements and iterated a few times the design, first with a custom controller, then by using WLED, adding magnets, adding small variants...
@@ -41,6 +43,10 @@ There is also a ring version.
 As well as a tile acting as a small shelf for decorations or small plants (with three variants for the back).
 
 {{< image src="images/render-tile-shelf.jpg" >}}
+
+And finally a tile with IKEA Skadis compatible holes.
+
+{{< image src="images/render-tile-skadis.jpg" >}}
 
 The controller box follows the same general shape. It houses a ESP8266 D1 Mini running WLED, has push button and a GX12-2 connector for power (also available for standard 5.5mm DC jack). In fact any MCU fitting inside the box can be used.
 
@@ -243,9 +249,10 @@ The most expensive item is the acrylic panels. You can go a lot cheaper by 3D pr
 {{< image src="piwigo:2026/01/17/20260117094309-9f37fc14" >}}
 {{< image src="piwigo:2026/01/17/20260117094309-4bb997ae" >}}
 {{< image src="piwigo:2026/01/17/20260117094308-1041f841" >}}
+{{< image src="piwigo:2026/10/18/20261018183927-7758a635" >}}
 
 If you are interrested in creating the same light you can find 3D printing models, DXF and GERBER files on Printables: [Hexagonal light panels by mistic100](https://www.printables.com/model/1559320-hexagonal-light-panels).
 
-And all the source files here: [StrangePlanet-HexaLightPanels_2026-01-16.zip (23.9 Mio)](https://www.strangeplanet.fr/files/Divers/StrangePlanet-HexaLightPanels_2026-01-16.zip)
+And all the source files here: [StrangePlanet-HexaLightPanels_2026-10-18.zip (25.8 Mio)](https://www.strangeplanet.fr/files/Divers/StrangePlanet-HexaLightPanels_2026-10-18.zip)
 
 ![](https://licensebuttons.net/l/by-nc-sa/3.0/nl/88x31.png)
