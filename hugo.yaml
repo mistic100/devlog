@@ -50,7 +50,7 @@ params:
     - name: "github"
       url: "https://github.com/mistic100"
     - name: "printables"
-      url: "https://www.printables.com/@mistic100"
+      url: "https://www.printables.com/@mistic100/models"
     - name: "piwigo"
       title: Photos
       url: "https://photos.strangeplanet.fr"
